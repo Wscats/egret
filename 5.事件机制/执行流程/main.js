@@ -1,3 +1,5 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
@@ -5,10 +7,10 @@ class Main extends egret.DisplayObjectContainer {
     }
     onAddToStage(event) {
         //创建一个男朋友
-        var boy = new Boy();
+        const boy = new Boy();
         boy.name = "男朋友";
         //创建一个女朋友
-        var girl = new Girl();
+        const girl = new Girl();
         girl.name = "女朋友";
         //注册侦听器
         boy.addEventListener(DateEvent.DATE, girl.getDate, girl);
@@ -24,7 +26,7 @@ class Boy extends egret.Sprite {
     }
     order() {
         //生成约会事件对象
-        var daterEvent = new DateEvent(DateEvent.DATE);
+        const daterEvent = new DateEvent(DateEvent.DATE);
         //添加对应的约会信息
         daterEvent._year = 2014;
         daterEvent._month = 8;

@@ -1,3 +1,5 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
@@ -5,7 +7,7 @@ class Main extends egret.DisplayObjectContainer {
     }
     onAddToStage(event) {
         // 在文档类中，实例化 GridSprite 即可。
-        var _myGrid = new GridSprite();
+        const _myGrid = new GridSprite();
         this.addChild(_myGrid);
     }
 }

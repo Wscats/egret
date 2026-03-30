@@ -1,3 +1,5 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
@@ -5,7 +7,7 @@ class Main extends egret.DisplayObjectContainer {
     }
     onAddToStage(event) {
         // 矩形
-        var shp = new egret.Shape();
+        let shp = new egret.Shape();
         shp.x = 200;
         shp.y = 20;
         shp.graphics.lineStyle(10, 0x00ff00); // 设置线条的样式，通过 lineStyle() 方法实现。该方法的第一个参数是描边的线条宽度，第二个参数是描边的颜色
@@ -18,7 +20,7 @@ class Main extends egret.DisplayObjectContainer {
         this.addChild(shp);
 
         // 圆形
-        var shp = new egret.Shape();
+        let shp = new egret.Shape();
         shp.x = 80;
         shp.y = 100;
         shp.graphics.lineStyle(10, 0x00ff00);
@@ -31,7 +33,7 @@ class Main extends egret.DisplayObjectContainer {
 
         // 直线
         // moveTo() 和 lineTo()，它们输入参数是一对坐标值。moveTo() 负责绘制直线的起始点，lineTo() 负责绘制直线的终点
-        var shp = new egret.Shape();
+        let shp = new egret.Shape();
         // 在绘图直线前，需要先制定线条的样式，设置 lineStyle() 方法
         shp.graphics.lineStyle(2, 0x00ff00);
         // 然后使用 moveTo() 来设定线条的起始点，使用 lineTo() 来设定线条的终点
@@ -41,7 +43,7 @@ class Main extends egret.DisplayObjectContainer {
         this.addChild(shp);
 
         // 多直线组成的折线
-        var shp = new egret.Shape();
+        let shp = new egret.Shape();
         shp.graphics.lineStyle(2, 0x00ff00);
         shp.graphics.moveTo(68, 84);
         // 绘制折线时，无需多次使用 moveTo() 方法，连续使用 lineTo() 方法即可
@@ -55,7 +57,7 @@ class Main extends egret.DisplayObjectContainer {
         this.addChild(shp);
 
         // 曲线
-        var shp = new egret.Shape();
+        let shp = new egret.Shape();
         shp.graphics.lineStyle( 2, 0x00ff00 );
         shp.graphics.moveTo( 50, 50);
         shp.graphics.curveTo( 100,100, 200,50);
@@ -63,7 +65,7 @@ class Main extends egret.DisplayObjectContainer {
         this.addChild( shp );
 
         // 圆弧
-        var shp = new egret.Shape();
+        const shp = new egret.Shape();
         shp.graphics.beginFill( 0x1122cc );
         // 前两个参数是圆弧路径的圆心位置，radius 是圆弧半径。startAngle 是圆弧起点的角度，从x 轴方向开始计算，以弧度为单位，endAngle 是圆弧终点的角度，anticlockwise 控制绘制方向，如果为 true，逆时针绘制圆弧，反之，顺时针绘制
         shp.graphics.drawArc(150,200,20,0,Math.PI,true);

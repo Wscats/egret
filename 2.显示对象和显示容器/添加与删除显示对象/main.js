@@ -1,3 +1,5 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
@@ -10,13 +12,13 @@ class Main extends egret.DisplayObjectContainer {
         // 绿色的容器x轴位置设置为120像素。
         // 红色的容器y轴位置设置为130像素
         // 将两个容器都添加到显示列表中，他们的父级都是文档类。下面是示例代码：
-        var sprcon1 = new egret.Sprite();
+        const sprcon1 = new egret.Sprite();
         sprcon1.graphics.beginFill(0x00ff00);
         sprcon1.graphics.drawRect(0, 0, 100, 100);
         sprcon1.graphics.endFill();
         this.addChild(sprcon1);
         sprcon1.x = 120;
-        var sprcon2 = new egret.Sprite();
+        const sprcon2 = new egret.Sprite();
         sprcon2.graphics.beginFill(0xff0000);
         sprcon2.graphics.drawRect(0, 0, 100, 100);
         sprcon2.graphics.endFill();
@@ -24,7 +26,7 @@ class Main extends egret.DisplayObjectContainer {
         sprcon2.y = 130;
 
 
-        var spr = new egret.Sprite();
+        const spr = new egret.Sprite();
         spr.graphics.beginFill(0x0000ff);
         spr.graphics.drawRect(0, 0, 50, 50);
         spr.graphics.endFill();

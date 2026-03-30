@@ -1,10 +1,12 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
         this.addEventListener(egret.Event.ADDED_TO_STAGE, this.onAddToStage, this);
     }
     onAddToStage(event) {
-        var request = new egret.HttpRequest();
+        const request = new egret.HttpRequest();
         request.responseType = egret.HttpResponseType.TEXT;
         request.open("http://httpbin.org/get", egret.HttpMethod.GET);
         request.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");

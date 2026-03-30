@@ -1,10 +1,12 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
         this.addEventListener(egret.Event.ADDED_TO_STAGE, this.onAddToStage, this);
     }
     onAddToStage(event) {
-        var shp = new egret.Shape();
+        const shp = new egret.Shape();
         shp.graphics.beginFill(0x00ff00);
         shp.graphics.drawRect(0, 0, 100, 100);
         shp.graphics.endFill();
@@ -32,12 +34,12 @@ class Main extends egret.DisplayObjectContainer {
     }
     makeContainer() {
         // 创建一个空的 DisplayObjectContainer，把它的 x 和 y 坐标都改为
-        var container = new egret.DisplayObjectContainer();
+        const container = new egret.DisplayObjectContainer();
         container.x = 200;
         container.y = 200;
         this.addChild(container);
         //画一个红色的圆，添加到 container 中
-        var circle = new egret.Shape();
+        let circle = new egret.Shape();
         circle.graphics.beginFill(0xff0000);
         circle.graphics.drawCircle(25, 25, 25);
         circle.graphics.endFill();
@@ -48,7 +50,7 @@ class Main extends egret.DisplayObjectContainer {
 
         function onClick() {
             //把舞台左上角的坐标(0,0)转换为 container 内部的坐标
-            var targetPoint = container.globalToLocal(0, 0);
+            const targetPoint = container.globalToLocal(0, 0);
             //重新定位圆，可以看到圆形移到了屏幕的左上角
             circle.x = targetPoint.x;
             circle.y = targetPoint.y;
@@ -59,7 +61,7 @@ class Main extends egret.DisplayObjectContainer {
         var offsetX;
         var offsetY;
         //画一个红色的圆
-        var circle = new egret.Shape();
+        let circle = new egret.Shape();
         circle.graphics.beginFill(0xff0000);
         circle.graphics.drawCircle(25, 25, 25);
         circle.graphics.endFill();
@@ -92,7 +94,7 @@ class Main extends egret.DisplayObjectContainer {
     }
 
     changeCircleSize() {
-        var circle = new egret.Shape();
+        const circle = new egret.Shape();
         circle.graphics.beginFill(0xff6666);
         circle.graphics.drawCircle(80, 60, 25);
         circle.graphics.endFill();

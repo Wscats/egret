@@ -1,8 +1,10 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
         //创建一个计时器对象
-        var timer = new egret.Timer(500, 5);
+        const timer = new egret.Timer(500, 5);
         //注册事件侦听器
         timer.addEventListener(egret.TimerEvent.TIMER, this.timerFunc, this);
         timer.addEventListener(egret.TimerEvent.TIMER_COMPLETE, this.timerComFunc, this);

@@ -1,3 +1,5 @@
+'use strict';
+
 class Main extends egret.DisplayObjectContainer {
     constructor() {
         super();
@@ -6,7 +8,7 @@ class Main extends egret.DisplayObjectContainer {
     onAddToStage(event) {
         // 1.普通文本
         // 普通文本是用于显示标准文本内容的文本类型。
-        var label = new egret.TextField();
+        const label = new egret.TextField();
         label.text = "This is a text!";
         label.textColor = 0x000000;
         this.addChild(label);
@@ -14,7 +16,7 @@ class Main extends egret.DisplayObjectContainer {
         // 2.输入文本
         // 输入文本是允许用户输入的文本类型。
         // 将文本框设置为可输入的代码如下：
-        var txInput = new egret.TextField();
+        const txInput = new egret.TextField();
         txInput.type = egret.TextFieldType.INPUT;
         txInput.width = 282;
         txInput.height = 43;
@@ -23,7 +25,7 @@ class Main extends egret.DisplayObjectContainer {
         txInput.textColor = 0x000000;
         /// 注意_container是事先建立好的一个显示容器，即 egret.Sprite，并且已经添加到显示列表中
         this.addChild(txInput);
-        var _myGrid = new GridSprite();
+        const _myGrid = new GridSprite();
         this.addChild(_myGrid);
     }
 }
